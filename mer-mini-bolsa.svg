@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1900" viewBox="0 0 2400 1900" font-family="Carlito, Calibri, Arial, sans-serif" font-size="24" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="2400" height="1900" fill="#ffffff"/>
+<text x="40" y="60" font-size="34" font-weight="bold" fill="#1f3a5f">Mini bolsa de Florianópolis: modelo conceitual (notação de Chen)</text>
+<g stroke="#44546a" stroke-width="2" fill="none">
+<line x1="300" y1="800" x2="550" y2="800"/>
+<line x1="800" y1="800" x2="550" y2="800"/>
+<line x1="800" y1="330" x2="800" y2="560"/>
+<line x1="800" y1="800" x2="800" y2="560"/>
+<line x1="1650" y1="330" x2="1650" y2="560"/>
+<line x1="1650" y1="800" x2="1650" y2="560"/>
+<line x1="800" y1="800" x2="1225" y2="800"/>
+<line x1="1650" y1="800" x2="1225" y2="800"/>
+<line x1="800" y1="800" x2="1025" y2="1025"/>
+<line x1="1250" y1="1250" x2="1025" y2="1025"/>
+<line x1="1650" y1="800" x2="1450" y2="1025"/>
+<line x1="1250" y1="1250" x2="1450" y2="1025"/>
+<line x1="2050" y1="1250" x2="1650" y2="1250"/>
+<line x1="1250" y1="1250" x2="1650" y2="1250"/>
+<line x1="1250" y1="1700" x2="1130" y2="1475"/>
+<line x1="1250" y1="1250" x2="1130" y2="1475"/>
+<line x1="1250" y1="1700" x2="1370" y2="1475"/>
+<line x1="1250" y1="1250" x2="1370" y2="1475"/>
+<line x1="1250" y1="1700" x2="775" y2="1700"/>
+<line x1="300" y1="1700" x2="775" y2="1700"/>
+<line x1="300" y1="1700" x2="550" y2="1250"/>
+<line x1="800" y1="800" x2="550" y2="1250"/>
+<line x1="300" y1="800" x2="190" y2="675"/>
+<line x1="300" y1="800" x2="395" y2="675"/>
+<line x1="300" y1="800" x2="175" y2="930"/>
+<line x1="300" y1="800" x2="410" y2="935"/>
+<line x1="800" y1="330" x2="590" y2="300"/>
+<line x1="800" y1="330" x2="800" y2="205"/>
+<line x1="800" y1="330" x2="1010" y2="300"/>
+<line x1="1650" y1="330" x2="1440" y2="300"/>
+<line x1="1650" y1="330" x2="1865" y2="300"/>
+<line x1="800" y1="800" x2="570" y2="690"/>
+<line x1="800" y1="800" x2="1030" y2="690"/>
+<line x1="800" y1="800" x2="800" y2="925"/>
+<line x1="1650" y1="800" x2="1850" y2="685"/>
+<line x1="1650" y1="800" x2="1925" y2="795"/>
+<line x1="1650" y1="800" x2="1885" y2="905"/>
+<line x1="1650" y1="800" x2="1670" y2="935"/>
+<line x1="1250" y1="1250" x2="950" y2="1195"/>
+<line x1="1250" y1="1250" x2="920" y2="1275"/>
+<line x1="1250" y1="1250" x2="950" y2="1355"/>
+<line x1="1250" y1="1250" x2="1000" y2="1115"/>
+<line x1="1250" y1="1250" x2="1475" y2="1324"/>
+<line x1="1250" y1="1250" x2="1550" y2="1465"/>
+<line x1="2050" y1="1250" x2="2050" y2="1125"/>
+<line x1="2050" y1="1250" x2="1950" y2="1375"/>
+<line x1="2050" y1="1250" x2="2200" y2="1375"/>
+<line x1="1250" y1="1700" x2="1130" y2="1820"/>
+<line x1="1250" y1="1700" x2="1520" y2="1670"/>
+<line x1="1250" y1="1700" x2="1530" y2="1780"/>
+<line x1="1250" y1="1700" x2="1340" y2="1825"/>
+<line x1="300" y1="1700" x2="180" y2="1575"/>
+<line x1="300" y1="1700" x2="435" y2="1810"/>
+<line x1="300" y1="1700" x2="295" y2="1815"/>
+<line x1="300" y1="1700" x2="110" y2="1780"/>
+<line x1="1225" y1="800" x2="1225" y2="680"/>
+</g>
+<rect x="700.0" y="297.0" width="200" height="66" fill="#dbe8f7" stroke="#1f3a5f" stroke-width="3"/>
+<text x="800" y="338" text-anchor="middle" font-weight="bold" font-size="26" fill="#1f3a5f">CORRETORA</text>
+<rect x="1550.0" y="297.0" width="200" height="66" fill="#dbe8f7" stroke="#1f3a5f" stroke-width="3"/>
+<text x="1650" y="338" text-anchor="middle" font-weight="bold" font-size="26" fill="#1f3a5f">COMPANHIA</text>
+<rect x="200.0" y="767.0" width="200" height="66" fill="#dbe8f7" stroke="#1f3a5f" stroke-width="3"/>
+<text x="300" y="808" text-anchor="middle" font-weight="bold" font-size="26" fill="#1f3a5f">INVESTIDOR</text>
+<rect x="700.0" y="767.0" width="200" height="66" fill="#dbe8f7" stroke="#1f3a5f" stroke-width="3"/>
+<text x="800" y="808" text-anchor="middle" font-weight="bold" font-size="26" fill="#1f3a5f">CONTA</text>
+<rect x="1550.0" y="767.0" width="200" height="66" fill="#dbe8f7" stroke="#1f3a5f" stroke-width="3"/>
+<text x="1650" y="808" text-anchor="middle" font-weight="bold" font-size="26" fill="#1f3a5f">ATIVO</text>
+<rect x="200.0" y="1667.0" width="200" height="66" fill="#dbe8f7" stroke="#1f3a5f" stroke-width="3"/>
+<text x="300" y="1708" text-anchor="middle" font-weight="bold" font-size="26" fill="#1f3a5f">LANÇAMENTO</text>
+<rect x="1150.0" y="1217.0" width="200" height="66" fill="#dbe8f7" stroke="#1f3a5f" stroke-width="3"/>
+<text x="1250" y="1258" text-anchor="middle" font-weight="bold" font-size="26" fill="#1f3a5f">ORDEM</text>
+<rect x="1950.0" y="1217.0" width="200" height="66" fill="#dbe8f7" stroke="#1f3a5f" stroke-width="3"/>
+<text x="2050" y="1258" text-anchor="middle" font-weight="bold" font-size="26" fill="#1f3a5f">PREGÃO</text>
+<rect x="1150.0" y="1667.0" width="200" height="66" fill="#dbe8f7" stroke="#1f3a5f" stroke-width="3"/>
+<text x="1250" y="1708" text-anchor="middle" font-weight="bold" font-size="26" fill="#1f3a5f">NEGÓCIO</text>
+<polygon points="550,754.0 635.0,800 550,846.0 465.0,800" fill="#fdf1c9" stroke="#8a6d00" stroke-width="2.5"/>
+<text x="550" y="807" text-anchor="middle" font-size="24" fill="#4d3b00">possui</text>
+<polygon points="800,514.0 885.0,560 800,606.0 715.0,560" fill="#fdf1c9" stroke="#8a6d00" stroke-width="2.5"/>
+<text x="800" y="567" text-anchor="middle" font-size="24" fill="#4d3b00">mantém</text>
+<polygon points="1650,514.0 1735.0,560 1650,606.0 1565.0,560" fill="#fdf1c9" stroke="#8a6d00" stroke-width="2.5"/>
+<text x="1650" y="567" text-anchor="middle" font-size="24" fill="#4d3b00">emite</text>
+<polygon points="1225,754.0 1310.0,800 1225,846.0 1140.0,800" fill="#fdf1c9" stroke="#8a6d00" stroke-width="2.5"/>
+<text x="1225" y="807" text-anchor="middle" font-size="24" fill="#4d3b00">detém</text>
+<polygon points="1025,979.0 1110.0,1025 1025,1071.0 940.0,1025" fill="#fdf1c9" stroke="#8a6d00" stroke-width="2.5"/>
+<text x="1025" y="1032" text-anchor="middle" font-size="24" fill="#4d3b00">envia</text>
+<polygon points="1450,979.0 1535.0,1025 1450,1071.0 1365.0,1025" fill="#fdf1c9" stroke="#8a6d00" stroke-width="2.5"/>
+<text x="1450" y="1032" text-anchor="middle" font-size="24" fill="#4d3b00">visa</text>
+<polygon points="1650,1204.0 1735.0,1250 1650,1296.0 1565.0,1250" fill="#fdf1c9" stroke="#8a6d00" stroke-width="2.5"/>
+<text x="1650" y="1257" text-anchor="middle" font-size="24" fill="#4d3b00">entra</text>
+<polygon points="1130,1429.0 1215.0,1475 1130,1521.0 1045.0,1475" fill="#fdf1c9" stroke="#8a6d00" stroke-width="2.5"/>
+<text x="1130" y="1482" text-anchor="middle" font-size="24" fill="#4d3b00">compra</text>
+<polygon points="1370,1429.0 1455.0,1475 1370,1521.0 1285.0,1475" fill="#fdf1c9" stroke="#8a6d00" stroke-width="2.5"/>
+<text x="1370" y="1482" text-anchor="middle" font-size="24" fill="#4d3b00">vende</text>
+<polygon points="775,1654.0 860.0,1700 775,1746.0 690.0,1700" fill="#fdf1c9" stroke="#8a6d00" stroke-width="2.5"/>
+<text x="775" y="1707" text-anchor="middle" font-size="24" fill="#4d3b00">gera</text>
+<polygon points="550,1204.0 635.0,1250 550,1296.0 465.0,1250" fill="#fdf1c9" stroke="#8a6d00" stroke-width="2.5"/>
+<text x="550" y="1257" text-anchor="middle" font-size="24" fill="#4d3b00">movimenta</text>
+<ellipse cx="190" cy="675" rx="50.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="190" y="683" text-anchor="middle" fill="#222">cpf</text>
+<line x1="171.7" y1="688" x2="208.3" y2="688" stroke="#222" stroke-width="1.8"/>
+<ellipse cx="395" cy="675" rx="50.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="395" y="683" text-anchor="middle" fill="#222">nome</text>
+<ellipse cx="175" cy="930" rx="110.5" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="175" y="938" text-anchor="middle" fill="#222">data_nascimento</text>
+<ellipse cx="410" cy="935" rx="61.699999999999996" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="410" y="943" text-anchor="middle" fill="#222">contato</text>
+<ellipse cx="590" cy="300" rx="50.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="590" y="308" text-anchor="middle" fill="#222">cnpj</text>
+<line x1="565.6" y1="313" x2="614.4" y2="313" stroke="#222" stroke-width="1.8"/>
+<ellipse cx="800" cy="205" rx="50.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="800" y="213" text-anchor="middle" fill="#222">nome</text>
+<ellipse cx="1010" cy="300" rx="55.599999999999994" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1010" y="308" text-anchor="middle" fill="#222">codigo</text>
+<ellipse cx="1440" cy="300" rx="50.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1440" y="308" text-anchor="middle" fill="#222">cnpj</text>
+<line x1="1415.6" y1="313" x2="1464.4" y2="313" stroke="#222" stroke-width="1.8"/>
+<ellipse cx="1865" cy="300" rx="92.19999999999999" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1865" y="308" text-anchor="middle" fill="#222">razao_social</text>
+<ellipse cx="570" cy="690" rx="67.8" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="570" y="698" text-anchor="middle" fill="#222">id_conta</text>
+<line x1="521.2" y1="703" x2="618.8" y2="703" stroke="#222" stroke-width="1.8"/>
+<ellipse cx="1030" cy="690" rx="67.8" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1030" y="698" text-anchor="middle" fill="#222">situacao</text>
+<ellipse cx="800" cy="925" rx="50.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2" stroke-dasharray="7,5"/>
+<text x="800" y="933" text-anchor="middle" fill="#222">saldo</text>
+<ellipse cx="1850" cy="685" rx="55.599999999999994" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1850" y="693" text-anchor="middle" fill="#222">ticker</text>
+<line x1="1813.4" y1="698" x2="1886.6" y2="698" stroke="#222" stroke-width="1.8"/>
+<ellipse cx="1925" cy="795" rx="86.1" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1925" y="803" text-anchor="middle" fill="#222">tick_minimo</text>
+<ellipse cx="1885" cy="905" rx="86.1" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1885" y="913" text-anchor="middle" fill="#222">lote_padrao</text>
+<ellipse cx="1670" cy="935" rx="67.8" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1670" y="943" text-anchor="middle" fill="#222">situacao</text>
+<ellipse cx="950" cy="1195" rx="67.8" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="950" y="1203" text-anchor="middle" fill="#222">id_ordem</text>
+<line x1="901.2" y1="1208" x2="998.8" y2="1208" stroke="#222" stroke-width="1.8"/>
+<ellipse cx="920" cy="1275" rx="50.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="920" y="1283" text-anchor="middle" fill="#222">lado</text>
+<ellipse cx="950" cy="1355" rx="80.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="950" y="1363" text-anchor="middle" fill="#222">quantidade</text>
+<ellipse cx="1000" cy="1115" rx="67.8" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1000" y="1123" text-anchor="middle" fill="#222">instante</text>
+<ellipse cx="1475" cy="1324" rx="92.19999999999999" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1475" y="1332" text-anchor="middle" fill="#222">preco_limite</text>
+<ellipse cx="1550" cy="1465" rx="67.8" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1550" y="1473" text-anchor="middle" fill="#222">situacao</text>
+<ellipse cx="2050" cy="1125" rx="50.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="2050" y="1133" text-anchor="middle" fill="#222">data</text>
+<line x1="2025.6" y1="1138" x2="2074.4" y2="1138" stroke="#222" stroke-width="1.8"/>
+<ellipse cx="1950" cy="1375" rx="98.3" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1950" y="1383" text-anchor="middle" fill="#222">hora_abertura</text>
+<ellipse cx="2200" cy="1375" rx="110.5" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="2200" y="1383" text-anchor="middle" fill="#222">hora_fechamento</text>
+<ellipse cx="1130" cy="1820" rx="80.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1130" y="1828" text-anchor="middle" fill="#222">id_negocio</text>
+<line x1="1069.0" y1="1833" x2="1191.0" y2="1833" stroke="#222" stroke-width="1.8"/>
+<ellipse cx="1520" cy="1670" rx="80.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1520" y="1678" text-anchor="middle" fill="#222">quantidade</text>
+<ellipse cx="1530" cy="1780" rx="50.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1530" y="1788" text-anchor="middle" fill="#222">preco</text>
+<ellipse cx="1340" cy="1825" rx="67.8" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1340" y="1833" text-anchor="middle" fill="#222">instante</text>
+<ellipse cx="180" cy="1575" rx="98.3" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="180" y="1583" text-anchor="middle" fill="#222">id_lancamento</text>
+<line x1="100.7" y1="1588" x2="259.3" y2="1588" stroke="#222" stroke-width="1.8"/>
+<ellipse cx="435" cy="1810" rx="50.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="435" y="1818" text-anchor="middle" fill="#222">valor</text>
+<ellipse cx="295" cy="1815" rx="50.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="295" y="1823" text-anchor="middle" fill="#222">tipo</text>
+<ellipse cx="110" cy="1780" rx="61.699999999999996" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="110" y="1788" text-anchor="middle" fill="#222">horario</text>
+<ellipse cx="1225" cy="680" rx="80.0" ry="25.0" fill="#ffffff" stroke="#44546a" stroke-width="2"/>
+<text x="1225" y="688" text-anchor="middle" fill="#222">quantidade</text>
+<text x="440" y="832" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(1,1)</text>
+<text x="660" y="780" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(0,N)</text>
+<text x="774" y="409" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(1,1)</text>
+<text x="826" y="733" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(0,N)</text>
+<text x="1624" y="409" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(1,1)</text>
+<text x="1676" y="733" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(0,N)</text>
+<text x="940" y="832" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(0,N)</text>
+<text x="1510" y="780" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(0,N)</text>
+<text x="843" y="886" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(1,1)</text>
+<text x="1207" y="1176" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(0,N)</text>
+<text x="1575" y="852" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(1,1)</text>
+<text x="1325" y="1210" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(0,N)</text>
+<text x="1910" y="1230" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(1,1)</text>
+<text x="1390" y="1230" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(0,N)</text>
+<text x="1237" y="1625" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(0,1)</text>
+<text x="1191" y="1312" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(1,1)</text>
+<text x="1309" y="1650" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(0,1)</text>
+<text x="1263" y="1337" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(1,1)</text>
+<text x="1110" y="1680" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(0,1)</text>
+<text x="440" y="1732" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(2,2)</text>
+<text x="360" y="1651" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(0,N)</text>
+<text x="740" y="861" text-anchor="middle" font-weight="bold" font-size="24" fill="#b00020">(1,1)</text>
+<g transform="translate(1600,1750)" font-size="20" fill="#222">
+<rect x="0" y="0" width="720" height="130" fill="#fafafa" stroke="#bbb"/>
+<text x="16" y="28" font-weight="bold">Legenda</text>
+<rect x="16" y="42" width="50" height="26" fill="#dbe8f7" stroke="#1f3a5f" stroke-width="2"/><text x="78" y="62">entidade</text>
+<polygon points="250,40 280,56 250,72 220,56" fill="#fdf1c9" stroke="#8a6d00" stroke-width="2"/><text x="292" y="62">relacionamento</text>
+<ellipse cx="540" cy="55" rx="34" ry="14" fill="#fff" stroke="#44546a" stroke-width="2"/><text x="586" y="62">atributo</text>
+<ellipse cx="50" cy="100" rx="34" ry="14" fill="#fff" stroke="#44546a" stroke-width="2" stroke-dasharray="6,4"/><text x="96" y="107">atributo derivado</text>
+<text x="300" y="107">atributo sublinhado = identificador</text>
+<text x="16" y="124" font-size="1"> </text>
+</g>
+<text x="1600" y="1738" font-size="19" fill="#b00020">(mín,máx) ao lado de uma entidade: quantas ocorrências dela se ligam a uma da outra.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxMWU2NWZiMS0xNDI3LTQyNWEtOGRkMC0wNTk0MzcwODE5YTQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFphB7etNrfL9W4XydBAvOIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4ZTM3NmYyOS1lYmU2LTQ5MTUtOTE1MS0wZmM3OGNkOWRkZjFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNofEIMkjlPCgJFqcxNNl1O5wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg2tkqAW3dU6kTD6fRMxtKz6ndleeFKbWe+IrvXjh2P36kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNc6lxVnQV2Jy+0MrObpbQ8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIE2ztm3theQ6qsKiB5Vey/c1vZ27bClFdSvdU+V/X4OsZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUM0Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjExZTY1ZmIxLTE0MjctNDI1YS04ZGQwLTA1OTQzNzA4MTlhNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMyYTM4NWY1LTkyYjUtNDM3My04NTY5LTMzMzhjNGNlZDk1YnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDa2SoBbd1TqRMPp9EzG0rPqd2V54UptZ74iu9eOHY/fqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggsISnzGf17Q+8s9q5BXo4xwBa4jEEtCxF4jtXYYAqyGWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggXgUZvBwib4uvZG6YLz/qVYMYwVWtOG+M5FEaPR6nEmR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEtOa1q0QBl6t971PPFVQ4SZDFCgE2/0h3fuHBlFGKm7w/BX0o9jhitLImNCzWWlt5tJm+qU/7DhTFpLkm/SKy0=</c2pa:manifest></metadata></svg>

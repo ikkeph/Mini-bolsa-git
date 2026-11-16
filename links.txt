@@ -1,0 +1,28 @@
+Links externos usados no projeto
+
+IBGE, Cidades@, Florianópolis
+https://cidades.ibge.gov.br/brasil/sc/florianopolis
+
+B3, Ações
+https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/acoes.htm
+
+B3, Tick size (jan. 2021)
+https://www.b3.com.br/data/files/5E/26/FC/E2/CAB17710CF39C0778C094EA8/Tick%20Size_Jan2021.pdf
+
+B3, Manual de procedimentos operacionais de negociação (30/06/2025)
+https://sistemasweb.b3.com.br/normativos/MANUAL_DE_PROCEDIMENTOS_OPERACIONAIS_DE_NEGOCIACAO_DA_B3-30062025.pdf
+
+B3, Regulamentos e manuais: operações
+https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/estrutura-normativa/operacoes/
+
+CVM, Resolução nº 35
+https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol035consolid.pdf
+
+CVM, Resolução nº 225
+https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol225.htm
+
+Lei nº 6.404/1976 (sociedades por ações)
+https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm
+
+Lei nº 13.709/2018 (LGPD)
+https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
